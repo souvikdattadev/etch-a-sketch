@@ -11,12 +11,46 @@ body {
 h1 {
     font-size: 50px;
     font-weight: 900;
+    margin-top: 0;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 }
 
 main {
     min-height: 95vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+#sketch-pad {
+    width: 500px;
+    height: 500px;
+    border: 8px solid rgb(249, 169, 182);
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    outline: 4px solid rgb(255, 97, 123);
+}
+
+.box {
+    box-sizing: border-box;
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+#customize-div {
+margin-top: 20px;
+}
+
+#box-count-btn {
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    border-radius: 6px;
+    background-color: rgb(22, 49, 255);
+    padding: 6px 20px;
+    border: none;
+    box-shadow: 0 2px 6px rgba(213, 0, 0, 0.35);
+    cursor: pointer;
 }
 
